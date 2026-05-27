@@ -125,6 +125,19 @@
     line-height: 1.6;
     margin: 0;
   }
+
+  ul.entry-description {
+    padding-left: var(--spacing-lg);
+    margin: 0;
+
+    li {
+      margin-bottom: var(--spacing-sm);
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
 }
 
 /* Responsive Design */
@@ -200,6 +213,10 @@
 
     .entry-description {
       font-size: var(--font-size-sm);
+    }
+
+    ul.entry-description {
+      padding-left: var(--spacing-md);
     }
   }
 }

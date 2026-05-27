@@ -46,14 +46,14 @@ function AboutSection() {
                 About Me
               </motion.h1>
               <motion.p variants={fadeUp} className="about-description">
-                Hey there!<br></br> I’m Alejandro López, a Frontend-focused Full
-                Stack Developer based in Spain. I blend technical precision with
-                creative thinking to build digital products that balance
-                usability, scalability, and long-term maintainability. I develop
-                end-to-end solutions — from UX strategy and visual systems to
-                clean, production-ready implementations — bringing strong
-                attention to system coherence and product quality.
-              </motion.p>               
+                Hey there!<br></br> I’m Alejandro López, a Full-Stack Developer
+                based in Spain. I combine technical precision with creative
+                thinking to build digital products that balance usability,
+                scalability, and long-term maintainability. I develop end-to-end
+                solutions — from UX strategy and visual systems to clean,
+                production-ready implementations and AI-driven automations —
+                with strong attention to system coherence and product quality.
+              </motion.p>
               <motion.div className="about-stats" variants={fadeUp}>
                 <motion.div variants={fadeUp}>
                   <h2>+8 Years</h2>
@@ -80,7 +80,7 @@ function AboutSection() {
                 priority
                 className="profile-photo-about"
               />
-            </motion.figure>            
+            </motion.figure>
           </div>
         </motion.section>
       </main>

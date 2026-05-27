@@ -5,7 +5,7 @@ import "./CareerJourney.css";
 interface CareerEntry {
   year: string;
   title: string;
-  description: string;
+  description: string | string[];
   company?: string;
 }
 
@@ -51,26 +51,47 @@ const staggerContainer: Variants = {
 
 const careerData: CareerEntry[] = [
   {
+    year: "2025 - Present",
+    title: "Full Stack Engineer & Design Systems",
+    description: [
+      "Contract independently on short-term projects, delivering full-stack solutions and frontend architecture for digital products across multiple clients.",
+      "Building AI-native development workflows and integrating artificial intelligence into development environments using tools such as Claude Code and GitHub Copilot.",
+      "Modernization of legacy applications through migration of jQuery components to React + TypeScript within full-stack environments based on the MERN ecosystem.",
+    ],
+    company: "Freelance",
+  },
+  {
     year: "2024-2025",
     title: "Full Stack Developer & UX/UI Designer",
-    description:
-      "I contributed to the evolution of a marketplace ERP by developing a key bulk product import feature that optimized product upload and management within the SaaS platform. I also improved the interface, onboarding, and overall user experience, enhancing platform adoption, reducing friction, and increasing operational efficiency.",
-    company: "OCEGES (SaaS ERP for eCommerce)",
+    description: [
+      "Developed a bulk import system with automated product mapping to facilitate synchronization and integration of eCommerce catalogs.",
+      "Designed and implemented a unified design system (UI + components + interaction patterns) for the ERP, improving visual and functional consistency across the platform and establishing reusable standards for the development team.",
+      "Redesigned key ERP modules applying UX principles, optimizing workflows and onboarding to improve usability in complex internal processes.",
+    ],
+    company:
+      "OCEGES (ERP SaaS specialized in automation and management of eCommerce operations, startup of ~10 people)",
   },
   {
     year: "2023-2024",
     title: "Full Stack Developer",
-    description:
-      "I contributed to the design and development of a Round Robin commercial assignment system, automating the fair distribution of incoming leads to streamline processes and improve the performance of the sales department. This solution was complemented by process automations, email workflows, user dashboards, and the definition of key metrics, enabling real-time tracking and more informed, data-driven decision-making.",
-    company: "FORLOPD, Data Privacy and Security",
+    description: [
+      "Designed and implemented an automated lead assignment system based on a Round Robin logic, optimizing the distribution of sales opportunities and improving the operational efficiency of the sales team.",
+      "Developed dashboards and internal tools for tracking metrics and performance.",
+      "Implemented automations and communication workflows to optimize internal processes and reduce manual tasks.",
+    ],
+    company:
+      "FORLOPD (B2B consultancy specialized in data protection, cybersecurity, and regulatory compliance)",
   },
   {
     year: "2016-2022",
-    title: "Project Manager | Graphic Designer and Digital Producer",
-    description:
-      "I lead design projects as a freelance, focused on corporate identity, branding, and digital content, specializing in interface design and user experience for digital products. During this period, I developed coherent and scalable solutions, optimizing interaction, visual consistency, and corporate guidelines, laying the foundation for robust, usability-focused interfaces within complex digital systems.",
+    title: "Senior UX/UI | Digital Product Designer",
+    description: [
+      "Led 50+ digital projects across multiple industries, delivering UX/UI, branding, and digital product solutions from concept to delivery.",
+      "Coordinated multidisciplinary teams of up to 10 people, managing workflows, creative direction, and cross-functional collaboration.",
+      "Owned the full project lifecycle — including user flows, prototyping, stakeholder communication, vendor coordination, and final delivery.",
+    ],
     company: "Freelance",
-  } 
+  },
 ];
 
 function CareerJourney({ className = "" }: CareerJourneyProps) {
@@ -115,7 +136,15 @@ function CareerJourney({ className = "" }: CareerJourneyProps) {
               {entry.company && (
                 <span className="entry-company">{entry.company}</span>
               )}
-              <p className="entry-description">{entry.description}</p>
+              {Array.isArray(entry.description) ? (
+                <ul className="entry-description">
+                  {entry.description.map((point, pointIndex) => (
+                    <li key={pointIndex}>{point}</li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="entry-description">{entry.description}</p>
+              )}
             </motion.div>
           </motion.article>
         ))}
