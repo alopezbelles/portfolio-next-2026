@@ -33,7 +33,6 @@ const staggerContainer: Variants = {
 };
 
 function HomePage({ projects, carouselImages }: HomePageProps) {
-
   return (
     <div className="home-page">
       <main className="main-content">
@@ -68,13 +67,14 @@ function HomePage({ projects, carouselImages }: HomePageProps) {
             <motion.h1 variants={fadeUp} className="hero-title">
               Alejandro López
               <br />
-              FrontEnd Engineer
+              Full Stack Developer
             </motion.h1>
             <motion.p variants={fadeUp} className="hero-description">
-              Frontend-focused Full Stack Developer specialized in building
-              <b> end-to-end digital products</b>, from UX strategy to scalable,
-              maintainable implementation. Product-driven mindset with a strong
-              focus on usability, system coherence, and technical quality.
+              Full-Stack Developer (React & TypeScript) specialized in building
+              <b> end-to-end digital products</b> for ERP, eCommerce, and design
+              systems. Product-driven mindset focused on usability, scalability,
+              system coherence, and technical quality, from UX strategy and
+              architecture to final implementation.
             </motion.p>
             <motion.nav variants={fadeUp} className="hero-ctas">
               <motion.div
