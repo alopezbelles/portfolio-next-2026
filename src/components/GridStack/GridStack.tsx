@@ -43,7 +43,7 @@ const technologies: Technology[] = [
   },
   {
     name: "GitHub Copilot",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/githubcopilot/githubcopilot-original.svg",
+    icon: "https://raw.githubusercontent.com/primer/octicons/main/icons/copilot-24.svg",
     alt: "GitHub Copilot",
   },
   {
