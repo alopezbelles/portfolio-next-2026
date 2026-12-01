@@ -52,7 +52,7 @@ const staggerContainer: Variants = {
 
 const careerData: CareerEntry[] = [
   {
-    year: "SEPT 2025 — PRESENT",
+    year: "2025 — PRESENT",
     title: "AI-Assisted Software Developer & Digital Product Designer",
     company: "Independent Projects",
     summary: "Software development, generative AI integrations, and workflow automation.",
@@ -64,7 +64,7 @@ const careerData: CareerEntry[] = [
     ],
   },
   {
-    year: "SEPT 2024 — SEPT 2025",
+    year: "2024 — 2025",
     title: "Full-Stack Developer & UX/UI Designer",
     company: "OCEGES",
     summary: "ERP SaaS platform specializing in eCommerce operations, management, and automation.",
@@ -76,7 +76,7 @@ const careerData: CareerEntry[] = [
     ],
   },
   {
-    year: "SEPT 2023 — SEPT 2024",
+    year: "2023 — 2024",
     title: "Full-Stack Developer",
     company: "FORLOPD",
     summary: "B2B consultancy specializing in data protection, cybersecurity, and regulatory compliance.",
