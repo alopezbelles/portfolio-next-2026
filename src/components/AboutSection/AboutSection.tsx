@@ -1,8 +1,8 @@
 "use client";
 import Image from "next/image";
-import Link from "next/link";
-import { motion, Variants } from "framer-motion";
+import { motion } from "framer-motion";
 import DataContact from "../DataContact/DataContact";
+import type { Variants } from "framer-motion";
 import "./AboutSection.css";
 
 // interface HomePageProps {
@@ -45,27 +45,37 @@ function AboutSection() {
               <motion.h1 variants={fadeUp} className="hero-title">
                 About Me
               </motion.h1>
-              <motion.p variants={fadeUp} className="about-description">
-                Hey there!<br></br> I’m Alejandro López, a Full-Stack Developer
-                based in Spain. I combine technical precision with creative
-                thinking to build digital products that balance usability,
-                scalability, and long-term maintainability. I develop end-to-end
-                solutions — from UX strategy and visual systems to clean,
-                production-ready implementations and AI-driven automations —
-                with strong attention to system coherence and product quality.
-              </motion.p>
+              <motion.div variants={fadeUp} className="about-description">
+                <p>Hey there!</p>
+                <p>
+                  I’m Alejandro López, an <b>AI-Assisted Software Developer</b> based
+                  in Spain, with 10+ years in design and 3+ in software
+                  development.
+                </p>
+                <p>
+                  I build intuitive, scalable, and maintainable products from
+                  strategy, UX/UI, and design systems through full-stack
+                  development, generative AI integration, and workflow
+                  automation. My approach combines product thinking with
+                  AI-assisted development, Spec-Driven Development, Context
+                  Engineering, and Harness Engineering.
+                </p>
+              </motion.div>
               <motion.div className="about-stats" variants={fadeUp}>
                 <motion.div variants={fadeUp}>
-                  <h2>+8 Years</h2>
-                  <p>Creating Digital Products</p>
+                  <h2>10+ Years</h2>
+                  <p>Design Experience</p>
+                  <p>UX/UI &amp; Digital Product Design</p>
                 </motion.div>
                 <motion.div variants={fadeUp}>
-                  <h2>+3 Years</h2>
-                  <p>Developing Full Stack Software</p>
+                  <h2>3+ Years</h2>
+                  <p>Full-Stack Software </p>
+                  <p>Development</p>
                 </motion.div>
                 <motion.div variants={fadeUp}>
-                  <h2>End-to-end product development:</h2>
-                  <p>Design, Dev & AI</p>
+                  <h2>End-to-End</h2>
+                  <p>Product Development</p>
+                  <p>Design, Engineering &amp; AI</p>
                 </motion.div>
               </motion.div>
               <DataContact fadeUp={fadeUp} />
@@ -74,7 +84,7 @@ function AboutSection() {
             <motion.figure className="profile-figure" variants={fadeUp}>
               <Image
                 src="/images/image-profile.jpg"
-                alt="Alex - Frontend Developer"
+                alt="Alejandro López"
                 width={400}
                 height={400}
                 priority

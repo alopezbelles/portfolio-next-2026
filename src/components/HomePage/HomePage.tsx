@@ -67,14 +67,15 @@ function HomePage({ projects, carouselImages }: HomePageProps) {
             <motion.h1 variants={fadeUp} className="hero-title">
               Alejandro López
               <br />
-              Full Stack Developer
+              AI-Assisted Software Developer
             </motion.h1>
             <motion.p variants={fadeUp} className="hero-description">
-              Full-Stack Developer (React & TypeScript) specialized in building
-              <b> end-to-end digital products</b> for ERP, eCommerce, and design
-              systems. Product-driven mindset focused on usability, scalability,
-              system coherence, and technical quality, from UX strategy and
-              architecture to final implementation.
+              Combining{" "}
+              <strong>full-stack development, digital product design, and artificial intelligence</strong>{" "}
+              to build end-to-end digital products. With experience in ERP, SaaS,
+              eCommerce, and design systems, I integrate product thinking, UX/UI
+              expertise, and AI-assisted development workflows to create intuitive,
+              scalable, and technically robust solutions.
             </motion.p>
             <motion.nav variants={fadeUp} className="hero-ctas">
               <motion.div

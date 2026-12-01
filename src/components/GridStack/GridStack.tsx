@@ -32,6 +32,21 @@ const staggerContainer: Variants = {
 
 const technologies: Technology[] = [
   {
+    name: "Codex",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/codex/codex-original.svg",
+    alt: "OpenAI Codex",
+  },
+  {
+    name: "Claude Code",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/claudecode/claudecode-original.svg",
+    alt: "Claude Code",
+  },
+  {
+    name: "GitHub Copilot",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/githubcopilot/githubcopilot-original.svg",
+    alt: "GitHub Copilot",
+  },
+  {
     name: "React",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
     alt: "React",
@@ -110,6 +125,11 @@ const technologies: Technology[] = [
     name: "Illustrator",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg",
     alt: "Illustrator",
+  },
+  {
+    name: "Git",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
+    alt: "Git",
   },
 ];
 

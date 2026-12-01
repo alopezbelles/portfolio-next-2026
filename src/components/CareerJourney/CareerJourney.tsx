@@ -5,6 +5,7 @@ import "./CareerJourney.css";
 interface CareerEntry {
   year: string;
   title: string;
+  summary: string;
   description: string | string[];
   company?: string;
 }
@@ -51,46 +52,50 @@ const staggerContainer: Variants = {
 
 const careerData: CareerEntry[] = [
   {
-    year: "2025 - Present",
-    title: "Full Stack Engineer & Design Systems",
+    year: "SEPT 2025 — PRESENT",
+    title: "AI-Assisted Software Developer & Digital Product Designer",
+    company: "Independent Projects",
+    summary: "Software development, generative AI integrations, and workflow automation.",
     description: [
-      "Contract independently on short-term projects, delivering full-stack solutions and frontend architecture for digital products across multiple clients.",
-      "Building AI-native development workflows and integrating artificial intelligence into development environments using tools such as Claude Code and GitHub Copilot.",
-      "Modernization of legacy applications through migration of jQuery components to React + TypeScript within full-stack environments based on the MERN ecosystem.",
+      "Develop independent digital products and full-stack applications, combining frontend architecture, API integrations, and UX/UI design.",
+      "Design and develop AI-powered automation pipelines for product data extraction, structured processing, validation, and visual content generation using Node.js and the OpenAI API.",
+      "Apply AI-assisted development methodologies, including Spec-Driven Development, Context Engineering, and Harness Engineering, to structure requirements, organize agent workflows, and validate implementations.",
+      "Integrate AI coding tools such as Codex, Claude Code, and GitHub Copilot into development workflows to support planning, implementation, and code review.",
     ],
+  },
+  {
+    year: "SEPT 2024 — SEPT 2025",
+    title: "Full-Stack Developer & UX/UI Designer",
+    company: "OCEGES",
+    summary: "ERP SaaS platform specializing in eCommerce operations, management, and automation.",
+    description: [
+      "Developed a bulk product import system with automated mapping to streamline eCommerce catalog integration.",
+      "Designed and implemented a unified design system connecting Figma, UI foundations, design tokens, reusable components, and interaction patterns.",
+      "Redesigned ERP interfaces, user flows, and onboarding experiences to simplify complex operational processes and improve usability.",
+      "Contributed to functional analysis, software maintenance, and feature development, translating business requirements into implemented solutions.",
+    ],
+  },
+  {
+    year: "SEPT 2023 — SEPT 2024",
+    title: "Full-Stack Developer",
+    company: "FORLOPD",
+    summary: "B2B consultancy specializing in data protection, cybersecurity, and regulatory compliance.",
+    description: [
+      "Designed and implemented an automated lead assignment system based on Round Robin logic, optimizing the distribution of sales opportunities.",
+      "Developed dashboards and internal tools for tracking business metrics and operational performance.",
+      "Implemented automations and communication workflows to streamline internal processes and reduce manual tasks.",
+    ],
+  },
+  {
+    year: "2016 — 2022",
+    title: "Senior UX/UI & Digital Product Designer",
     company: "Freelance",
-  },
-  {
-    year: "2024-2025",
-    title: "Full Stack Developer & UX/UI Designer",
+    summary: "Digital design, branding, user experience, and creative direction across multiple industries.",
     description: [
-      "Developed a bulk import system with automated product mapping to facilitate synchronization and integration of eCommerce catalogs.",
-      "Designed and implemented a unified design system (UI + components + interaction patterns) for the ERP, improving visual and functional consistency across the platform and establishing reusable standards for the development team.",
-      "Redesigned key ERP modules applying UX principles, optimizing workflows and onboarding to improve usability in complex internal processes.",
+      "Led 50+ digital projects, delivering UX/UI, branding, and digital product solutions from concept to delivery.",
+      "Coordinated multidisciplinary teams of up to 10 people, managing creative direction, workflows, and cross-functional collaboration.",
+      "Managed the full project lifecycle, including user flows, prototyping, visual design, stakeholder communication, and final delivery.",
     ],
-    company:
-      "OCEGES (ERP SaaS specialized in automation and management of eCommerce operations, startup of ~10 people)",
-  },
-  {
-    year: "2023-2024",
-    title: "Full Stack Developer",
-    description: [
-      "Designed and implemented an automated lead assignment system based on a Round Robin logic, optimizing the distribution of sales opportunities and improving the operational efficiency of the sales team.",
-      "Developed dashboards and internal tools for tracking metrics and performance.",
-      "Implemented automations and communication workflows to optimize internal processes and reduce manual tasks.",
-    ],
-    company:
-      "FORLOPD (B2B consultancy specialized in data protection, cybersecurity, and regulatory compliance)",
-  },
-  {
-    year: "2016-2022",
-    title: "Senior UX/UI | Digital Product Designer",
-    description: [
-      "Led 50+ digital projects across multiple industries, delivering UX/UI, branding, and digital product solutions from concept to delivery.",
-      "Coordinated multidisciplinary teams of up to 10 people, managing workflows, creative direction, and cross-functional collaboration.",
-      "Owned the full project lifecycle — including user flows, prototyping, stakeholder communication, vendor coordination, and final delivery.",
-    ],
-    company: "Freelance",
   },
 ];
 
@@ -113,7 +118,7 @@ function CareerJourney({ className = "" }: CareerJourneyProps) {
       <div className="timeline">
         <div className="timeline-line"></div>
 
-        {careerData.map((entry, index) => (
+        {careerData.map((entry) => (
           <motion.article
             key={entry.year}
             className="timeline-entry"
@@ -136,6 +141,7 @@ function CareerJourney({ className = "" }: CareerJourneyProps) {
               {entry.company && (
                 <span className="entry-company">{entry.company}</span>
               )}
+              <p className="entry-description summary">{entry.summary}</p>
               {Array.isArray(entry.description) ? (
                 <ul className="entry-description">
                   {entry.description.map((point, pointIndex) => (
